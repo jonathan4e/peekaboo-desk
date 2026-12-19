@@ -85,7 +85,7 @@ section {
     width: 170px;
     height: 205px;
     margin: 0 auto;
-    background-color: #fff0c2;
+    background-color: #d72833;
     border-left: 6px solid #976123;
     padding: 34px 16px 20px 22px;
     transform: rotate(-3deg);
@@ -132,6 +132,10 @@ a:hover {
 
 }
 
+.subtext {
+    font-size: 0.8rem;
+    color: #eedbb8;
+}
 
 #top-drawer {
     top: -24px;
@@ -160,6 +164,18 @@ a:hover {
     transform: translateX(-165px);
 }
 
+#right-drawer {
+    top: 25px;
+    right: -24px;
+    width: 220px;
+    height: 210px;
+    padding-left: 32px;
+    padding-right: 30px;
+}
+
+#right-drawer:hover {
+    transform: translateX(165px);
+}
 
 
 article,
